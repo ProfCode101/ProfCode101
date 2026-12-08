@@ -2,9 +2,9 @@
 <h3 align="center">ML/NLP enthusiast · DevOps & Cloud engineer in the making</h3>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/YOUR_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-  <a href="https://YOUR_USERNAME.github.io"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio"/></a>
+  <a href="https://www.linkedin.com/in/tasnim-rahmatullah-88b585256/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:tasnimdrmc6461@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://ProfCode101.github.io"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio"/></a>
 </p>
 
 ---
@@ -42,21 +42,21 @@
 
 | Project | What it does | Stack |
 |---|---|---|
-| [**Project One**](https://github.com/YOUR_USERNAME/REPO) | One-line description of the problem it solves | Python, PyTorch |
-| [**Project Two**](https://github.com/YOUR_USERNAME/REPO) | One-line description | Flask, Docker, AWS |
-| [**Project Three**](https://github.com/YOUR_USERNAME/REPO) | One-line description | Terraform, GitHub Actions |
+| [**BokuBot**](https://github.com/ProfCode101/BokuBot) | RAG pipelines helps students escape the pain of old university websites | Python, Langchain |
+| [**Time series analysis**](https://github.com/ProfCode101/Time-Series-Analysis) | Crypto price pred. with time series analysis | Tensorflow, Python |
+| [**GIG**](https://github.com/ProfCode101/GIG) | Platform for all day to day gigs | FastApi, PostgreSQL, React |
 
 ---
 
 ### 📊 GitHub stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ProfCode101&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ProfCode101&layout=compact&theme=tokyonight&hide_border=true" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true" />
+  <img src="https://streak-stats.demolab.com?user=ProfCode101&theme=tokyonight&hide_border=true" />
 </p>
 
 ---
